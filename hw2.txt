@@ -1,0 +1,22 @@
+1. ip.src == 198.105.254.25 ; 141
+2. arp ; Apple_01:a5:c9
+3. http.request.method == "GET" ; session-id=176-5516059-0295403
+4. dns.qry.name contains ".edu" ; www.map.wisc.edu
+5. ip.src==192.168.0.100 && ip.dst==207.171.162.173 ; adventures in Stochastic Processes
+
+7. tcp.port == 110 ; cs155@dummymail.com
+8. tcp.port == 110 ; whitehat
+9. tcp.port == 110 ; 5
+
+11. src host 131.253.40.84 ; 36
+12. dst port 80 ; 2283
+13. arp ; 10
+14. host 74.125.225.81 and port 443 ; 136
+
+15. nmap -sV scanme.nmap.org ; 22/tcp open ssh OpenSSH 6.6.1p1 Ubuntu 2ubuntu2.13, 80/tcp open http Apache httpd 2.4.7, 9929/tcp open nping-echo Nping echo, 31337/tcp open tcpwrapped
+16. sudo nmap -sU scanme.nmap.org ; (discovers open UDP ports)
+17. nmap -sV scanme.nmap.org ; Linux (CPE: cpe:/o:linux:linux_kernel)
+18. sudo nmap --script vuln scanme.nmap.org ; http on 80/tcp — likely vulnerable to Slowloris (CVE-2007-6750). Explanation: Slowloris keeps many HTTP connections half-open to exhaust the server's available connection slots, causing a denial-of-service for legitimate users.
+
+
+
